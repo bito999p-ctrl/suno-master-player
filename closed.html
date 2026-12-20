@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>AetherPlayer — サービス終了のお知らせ | Sonografica</title>
+  <meta name="description" content="AetherPlayer はサービスを終了しました。これまでご利用いただき、ありがとうございました。">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#08070d">
+  <style>
+    :root { --accent: #e27a22; }
+    * { box-sizing: border-box; margin: 0; }
+    html, body { height: 100%; }
+    body {
+      display: grid; place-items: center; padding: 32px 20px;
+      background: radial-gradient(120% 80% at 50% 0%, #1b1420 0%, #08070d 60%);
+      color: #f4f2ec; font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+      line-height: 1.9; -webkit-font-smoothing: antialiased;
+    }
+    main { width: min(560px, 100%); text-align: center; }
+    .tag { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); }
+    h1 { margin: 10px 0 28px; font-size: clamp(30px, 6vw, 44px); font-weight: 700; letter-spacing: .02em; }
+    p { color: #cfcbd6; font-size: 15px; }
+    p + p { margin-top: 18px; }
+    .thanks { margin-top: 30px; font-size: 18px; color: #f4f2ec; }
+    .en { margin-top: 36px; padding-top: 24px; border-top: 1px solid #2a2530; font-size: 13px; color: #8f8a98; line-height: 1.7; }
+    .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px; }
+    .links a {
+      padding: 10px 20px; border-radius: 999px; border: 1px solid #3a3440;
+      color: #f4f2ec; text-decoration: none; font-size: 14px; transition: border-color .3s, color .3s;
+    }
+    .links a:hover, .links a:focus-visible { border-color: var(--accent); color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">AetherPlayer</div>
+    <h1>サービス終了のお知らせ</h1>
+    <p>AetherPlayer は、Suno の曲を AetherMaster のマスタリングエンジンで処理した音のまま聴けるプレイヤーとして公開してきました。</p>
+    <p>Suno 側の仕様変更により曲の音声を読み込めなくなったため、このたびサービスを終了しました。</p>
+    <p class="thanks">これまでご利用いただき、本当にありがとうございました。</p>
+    <p class="en">AetherPlayer has been closed. A change on Suno's side means the player can no longer load songs.<br>Thank you so much for listening with us.</p>
+    <nav class="links">
+      <a href="https://bito999p-ctrl.github.io/sonografica/">Sonografica</a>
+      <a href="https://bito999p-ctrl.github.io/aether_master/">AetherMaster</a>
+    </nav>
+  </main>
+</body>
+</html>

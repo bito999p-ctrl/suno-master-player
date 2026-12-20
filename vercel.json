@@ -1,47 +1,9 @@
 {
   "version": 2,
   "builds": [
-    {
-      "src": "server.js",
-      "use": "@vercel/node"
-    },
-    {
-      "src": "index.html",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "styles.css",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "player.js",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "aether5-worklet.js",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "aether5-worker.js",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "visuals.js",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "engine/*.js",
-      "use": "@vercel/static"
-    }
+    { "src": "closed.html", "use": "@vercel/static" }
   ],
   "routes": [
-    {
-      "src": "/api/(.*)",
-      "dest": "server.js"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/$1"
-    }
+    { "src": "/(.*)", "dest": "/closed.html" }
   ]
 }
